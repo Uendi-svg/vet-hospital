@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Vet Hospital Tirana</title>
+  <link href="login.css" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="home.html" class="logo">
+        <img src="vethospital logo.jpeg" alt="Vet Hospital Tirana Logo">
+        <span>Vet Hospital Tirana</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== LOGIN BOX ===== -->
+  <div id="login-container">
+    <h2>Login</h2>
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+    <button id="loginBtn">Login</button>
+    <button id="signupBtn">Sign Up</button>
+    <hr>
+    <button id="googleSignIn">
+      <i class="fab fa-google"></i> Sign in with Google
+    </button>
+    <p id="authMessage" style="color:red; margin-top:10px;"></p>
+  </div>
+
+  <!-- ===== PROFILE SECTION ===== -->
+  <div id="profile-container" style="display:none;">
+    <h2>Welcome, <span id="userName"></span>!</h2>
+    <p>Email: <span id="userEmail"></span></p>
+    <img id="profilePic" style="width:100px; height:100px; border-radius:50%; margin:15px 0; object-fit:cover;">
+    <button class="home-btn" onclick="window.location.href='home.html'">🏠 Go to Home</button>
+    <button id="logoutBtn">Log Out</button>
+  </div>
+
+  <!-- Firebase Modular SDK -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>

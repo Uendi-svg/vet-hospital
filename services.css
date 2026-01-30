@@ -1,0 +1,184 @@
+
+.service-hero {
+  position: relative;
+  background: linear-gradient(135deg, #007bff, #00b4d8, #0096c7, #90e0ef);
+  background-size: 400% 400%;
+  animation: gradientFlow 10s ease infinite;
+  color: #fff;
+  padding: 160px 0 100px;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.navbar-brand {
+  margin-left: -40px; /* moves logo slightly to the left */
+}
+
+
+.service-hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.2rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  animation: fadeInDown 1.5s ease;
+}
+
+.service-hero p {
+  max-width: 600px;
+  margin: 0 auto;
+  animation: fadeInUp 1.5s ease;
+  opacity: 0.9;
+}
+
+/* Fade animations */
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* 🐾 SERVICE CARDS */
+.service-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+}
+
+.service-card i {
+  font-size: 3rem;
+  color: #0096c7;
+  transition: all 0.3s ease;
+}
+
+.service-card h5 {
+  font-family: 'Playfair Display', serif;
+  color: #007bff;
+  margin-bottom: 0.5rem;
+}
+
+.service-card p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.service-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+  background: linear-gradient(180deg, #f9fcff, #e9f5ff);
+}
+
+.service-card:hover i {
+  color: #0056b3;
+  transform: scale(1.1);
+}
+
+/* ✨ LIGHT FLOATING EFFECT */
+.service-card::before {
+  content: "";
+  position: absolute;
+  top: -80%;
+  left: -80%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.2) 0%, transparent 70%);
+  transform: scale(0);
+  transition: transform 0.5s ease;
+}
+
+.service-card:hover::before {
+  transform: scale(1);
+}
+
+/* 💫 CTA SECTION */
+.cta-section {
+  background: #f9fcff;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.cta-section h3 {
+  font-family: 'Playfair Display', serif;
+  color: #007bff;
+  margin-bottom: 1rem;
+}
+
+.cta-section p {
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.cta-section .btn-primary {
+  background: linear-gradient(90deg, #007bff, #00b4d8);
+  border: none;
+  border-radius: 30px;
+  padding: 12px 35px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.cta-section .btn-primary:hover {
+  transform: translateY(-4px);
+  background: linear-gradient(90deg, #0056b3, #0096c7);
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .service-hero h1 {
+    font-size: 2.4rem;
+  }
+  .service-card {
+    margin-bottom: 1rem;
+  }
+}
+
+form {
+  transition: all 0.3s ease;
+}
+
+form:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+#formMessage {
+  font-size: 1rem;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 60px;
+  height: 60px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  z-index: 999;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-decoration: none;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  color: white;
+}
+
